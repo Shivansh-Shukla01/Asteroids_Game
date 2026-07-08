@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3920c5c0-1502-4462-8568-94388522e17c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/PROJECTS/Asteroids" value="3GBoQx1ft8h2p3NRKHDPXDTBwq6" />
+    </persistenceIdMap>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="617" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000134689788946" />
+      <entry key="MS500" value="1.1085074194345461" />
+      <entry key="S2" value="1.963025260309755" />
+      <entry key="S5" value="3.300588168551858" />
+      <entry key="S10" value="4.364301520810991" />
+      <entry key="S30" value="6.902530776150598" />
+      <entry key="S60" value="11.006551399284353" />
+      <entry key="M2" value="19.126008593613022" />
+      <entry key="M5" value="35.49998893213787" />
+      <entry key="M10" value="47.98240028225105" />
+      <entry key="M15" value="56.04126767868247" />
+      <entry key="M30" value="72.92663751030975" />
+      <entry key="H1" value="90.03037012876113" />
+      <entry key="H2" value="102.85668963398513" />
+      <entry key="H4" value="110.79872075761949" />
+      <entry key="D1" value="118.37010568007261" />
+      <entry key="W1" value="119.76467272502903" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.9262582155021984E-180" />
+      <entry key="S2" value="1.3079109070440903E-45" />
+      <entry key="S5" value="1.1133489645913672E-18" />
+      <entry key="S10" value="1.0556336268659819E-9" />
+      <entry key="S30" value="0.0011762662261354812" />
+      <entry key="S60" value="0.05595474247046133" />
+      <entry key="M2" value="0.4849492239776342" />
+      <entry key="M5" value="1.9289170196220569" />
+      <entry key="M10" value="3.0963434019984253" />
+      <entry key="M15" value="3.6303094729563754" />
+      <entry key="M30" value="4.259115020693716" />
+      <entry key="H1" value="4.6143519685839385" />
+      <entry key="H2" value="4.803213806483033" />
+      <entry key="H4" value="4.900595504442502" />
+      <entry key="D1" value="4.983290305672721" />
+      <entry key="W1" value="4.997609392638378" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.3916640492268218E-4" />
+      <entry key="MS500" value="0.22348504709465256" />
+      <entry key="S2" value="1.34981089398962" />
+      <entry key="S5" value="2.88237347732906" />
+      <entry key="S10" value="4.093750755173568" />
+      <entry key="S30" value="6.742517290432643" />
+      <entry key="S60" value="10.92362855790132" />
+      <entry key="M2" value="19.487461603716405" />
+      <entry key="M5" value="37.333837454217736" />
+      <entry key="M10" value="51.01373441714192" />
+      <entry key="M15" value="59.62158428998032" />
+      <entry key="M30" value="77.15482776127074" />
+      <entry key="H1" value="94.62658852957956" />
+      <entry key="H2" value="107.64988647510192" />
+      <entry key="H4" value="115.69402067579199" />
+      <entry key="D1" value="123.35246841778063" />
+      <entry key="W1" value="124.76214843326008" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3GBoQx1ft8h2p3NRKHDPXDTBwq6" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="LOCAL" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "D:/PROJECTS/Asteroids",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="Asteroids" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.24374.152" />
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3920c5c0-1502-4462-8568-94388522e17c" name="Changes" comment="" />
+      <created>1783454310405</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783454310405</updated>
+      <workItem from="1783454311558" duration="1742000" />
+      <workItem from="1783493968011" duration="1632000" />
+      <workItem from="1783501709478" duration="627000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
