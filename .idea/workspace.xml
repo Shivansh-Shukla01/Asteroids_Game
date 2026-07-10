@@ -8,7 +8,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3920c5c0-1502-4462-8568-94388522e17c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/circleshape.py" beforeDir="false" afterPath="$PROJECT_DIR$/circleshape.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/constants.py" beforeDir="false" afterPath="$PROJECT_DIR$/constants.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
@@ -23,7 +25,7 @@
     </persistenceIdMap>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="618" />
+    <option name="cachedIndexableFilesCount" value="624" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
@@ -35,61 +37,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000000000012" />
-      <entry key="MS500" value="1.0016423758110424" />
-      <entry key="S2" value="1.2013112914936568" />
-      <entry key="S5" value="1.5266805857810568" />
-      <entry key="S10" value="1.7263651251593881" />
-      <entry key="S30" value="2.250619158015688" />
-      <entry key="S60" value="3.878282382035933" />
-      <entry key="M2" value="7.976501704447497" />
-      <entry key="M5" value="20.8534080704247" />
-      <entry key="M10" value="41.064966343623524" />
-      <entry key="M15" value="59.32508676347844" />
-      <entry key="M30" value="101.36934107907122" />
-      <entry key="H1" value="148.42161870604963" />
-      <entry key="H2" value="187.61957090729388" />
-      <entry key="H4" value="213.78295792721931" />
-      <entry key="D1" value="240.14119973228654" />
-      <entry key="W1" value="245.15001695181408" />
+      <entry key="MS100" value="1.6074995140915822" />
+      <entry key="MS500" value="2.5324400905039193" />
+      <entry key="S2" value="2.868562093748558" />
+      <entry key="S5" value="2.946130662403943" />
+      <entry key="S10" value="2.9728443595745757" />
+      <entry key="S30" value="2.9908985155603585" />
+      <entry key="S60" value="2.99544302574965" />
+      <entry key="M2" value="2.9977200159219413" />
+      <entry key="M5" value="3.009991135037652" />
+      <entry key="M10" value="3.798248604939383" />
+      <entry key="M15" value="6.763064884781559" />
+      <entry key="M30" value="26.185261672210338" />
+      <entry key="H1" value="82.38745810290538" />
+      <entry key="H2" value="174.2926130897918" />
+      <entry key="H4" value="266.41300286748367" />
+      <entry key="D1" value="389.1977321992023" />
+      <entry key="W1" value="416.27945809675816" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="6.396810981912559E-9" />
-      <entry key="MS500" value="0.022971677131078762" />
-      <entry key="S2" value="0.389312345530831" />
-      <entry key="S5" value="0.685676508042705" />
-      <entry key="S10" value="0.8280558604603344" />
-      <entry key="S30" value="0.9390453037075436" />
-      <entry key="S60" value="0.9690458926783728" />
-      <entry key="M2" value="0.9866263618118702" />
-      <entry key="M5" value="1.2151968915910616" />
-      <entry key="M10" value="2.327512766359991" />
-      <entry key="M15" value="3.6135451872606392" />
-      <entry key="M30" value="6.534872522242026" />
-      <entry key="H1" value="9.358562869505914" />
-      <entry key="H2" value="11.3839290638836" />
-      <entry key="H4" value="12.607156714641075" />
-      <entry key="D1" value="13.755004641365772" />
-      <entry key="W1" value="13.964670717347968" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.7396096795946615E-199" />
+      <entry key="S10" value="7.113837944003243E-100" />
+      <entry key="S30" value="2.0203771243470532E-33" />
+      <entry key="S60" value="1.0256642506401765E-16" />
+      <entry key="M2" value="2.6978197719845582E-8" />
+      <entry key="M5" value="0.0034889724293722855" />
+      <entry key="M10" value="0.19799292955223552" />
+      <entry key="M15" value="0.799315971626425" />
+      <entry key="M30" value="3.6147860428073852" />
+      <entry key="H1" value="9.198310622624849" />
+      <entry key="H2" value="16.468390985356233" />
+      <entry key="H4" value="22.959617998135258" />
+      <entry key="D1" value="30.99681471996354" />
+      <entry key="W1" value="32.704357061483556" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.5308824363021753E-5" />
-      <entry key="MS500" value="0.12428275039955525" />
-      <entry key="S2" value="0.9883007985015946" />
-      <entry key="S5" value="1.8543694135669473" />
-      <entry key="S10" value="2.344876598093468" />
-      <entry key="S30" value="3.1037513337277103" />
-      <entry key="S60" value="4.784620962027374" />
-      <entry key="M2" value="8.902337469436816" />
-      <entry key="M5" value="21.999653171562503" />
-      <entry key="M10" value="43.32348245876191" />
-      <entry key="M15" value="62.87277560200056" />
-      <entry key="M30" value="107.85001441529177" />
-      <entry key="H1" value="157.74227729940702" />
-      <entry key="H2" value="198.9803631495964" />
-      <entry key="H4" value="226.37720832350058" />
-      <entry key="D1" value="253.89383497380365" />
-      <entry key="W1" value="259.11434334545623" />
+      <entry key="MS100" value="1.5077559823907447" />
+      <entry key="MS500" value="2.4696997195803445" />
+      <entry key="S2" value="2.8480263285543823" />
+      <entry key="S5" value="2.937448588128491" />
+      <entry key="S10" value="2.968421987032318" />
+      <entry key="S30" value="2.9894059937882953" />
+      <entry key="S60" value="2.994694444705304" />
+      <entry key="M2" value="2.997345170173066" />
+      <entry key="M5" value="3.013291954194352" />
+      <entry key="M10" value="3.9949671444105177" />
+      <entry key="M15" value="7.558860456133761" />
+      <entry key="M30" value="29.790064227662533" />
+      <entry key="H1" value="91.56862190304331" />
+      <entry key="H2" value="190.74234136251982" />
+      <entry key="H4" value="289.3582426126339" />
+      <entry key="D1" value="420.19103708220473" />
+      <entry key="W1" value="448.98327884727564" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -100,7 +102,7 @@
   <component name="ProjectSessionTemplates">
     <option name="panelTemplate">
       <template>
-        <option name="modeId" value="Agent" />
+        <option name="modeId" value="Ask" />
         <option name="model">
           <model>
             <option name="modelType" value="builtin_id" />
@@ -134,7 +136,7 @@
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.appearance&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
@@ -168,8 +170,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.24374.152" />
-        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.26222.68" />
+        <option value="bundled-python-sdk-50341a9f1f9c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.26222.68" />
       </set>
     </attachedChunks>
   </component>
@@ -183,7 +185,15 @@
       <workItem from="1783454311558" duration="1742000" />
       <workItem from="1783493968011" duration="1632000" />
       <workItem from="1783501709478" duration="1861000" />
-      <workItem from="1783527468791" duration="2631000" />
+      <workItem from="1783527468791" duration="3917000" />
+      <workItem from="1783588189383" duration="656000" />
+      <workItem from="1783594189047" duration="681000" />
+      <workItem from="1783597501409" duration="2482000" />
+      <workItem from="1783600983082" duration="694000" />
+      <workItem from="1783602965139" duration="898000" />
+      <workItem from="1783603883428" duration="1480000" />
+      <workItem from="1783612637954" duration="2970000" />
+      <workItem from="1783671530279" duration="610000" />
     </task>
     <servers />
   </component>
